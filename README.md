@@ -15,7 +15,6 @@ and never rename this repo or the `klcautomation` account.
 | https://klcautomation.github.io/check-the-ride/partners/demo.mp4 | widescreen demo |
 | https://klcautomation.github.io/check-the-ride/partners/demo-vertical.mp4 | phone demo |
 | https://klcautomation.github.io/check-the-ride/partners/one-pager.pdf | customer leave-behind (QR points to the root URL) |
-| https://klcautomation.github.io/check-the-ride/partners/cheat-sheet.pdf | partner-only cheat sheet |
 
 | https://klcautomation.github.io/check-the-ride/checkout/ | `checkout/index.html` (lists all four packages) |
 | https://klcautomation.github.io/check-the-ride/report/ | `report/index.html` → existing $49 Stripe link |
