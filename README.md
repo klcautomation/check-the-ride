@@ -29,5 +29,3 @@ Rules:
 - Pages serves from `main` at `/`. Don't archive the repo, make it private, or change the Pages source.
 - If the site ever moves to klcautomation.net, leave this repo up and add redirects from every path above.
 - Every page keeps `<meta name="robots" content="noindex, nofollow">`.
-
-- Copy rules for every page: write `CurbCrown Report™` (never ®); the exact line `Not a safety rating. Public records only.` must appear on every page, and the word "safety" appears nowhere else; no letter grades or colors; say "Derby week"; delivery promise is the one sentence used on the landing page. Run the pre-deploy check before every push (it is kept outside this repo).
