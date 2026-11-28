@@ -6,6 +6,13 @@
 <meta name="robots" content="noindex, nofollow">
 <title>CurbCrown Report™ · KLC Automation</title>
 <meta name="description" content="CurbCrown Report™ — a plain-English records review. Not a safety rating. Public records only.">
+<meta name="theme-color" content="#f8f3e8">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:title" content="CurbCrown Report™ · KLC Automation">
+<meta property="og:description" content="A plain-English records review of a limo, party bus or coach company. Not a safety rating. Public records only.">
+<meta property="og:image" content="https://klcautomation.github.io/check-the-ride/sample-page1.png">
+<meta property="og:url" content="https://klcautomation.github.io/check-the-ride/">
 <style>
   :root{
     --ivory:#f8f3e8;
@@ -57,6 +64,15 @@
   .pay-line{font-family:Georgia,"Times New Roman",Times,serif;
     font-size:clamp(1.15rem,4vw,1.4rem);line-height:1.35;margin:0 auto 18px;max-width:18em}
   .pay-wrap{max-width:360px;margin:0 auto}
+  .sample a{display:block;color:inherit}
+  .steps{list-style:none;margin:18px auto 0;padding:0;max-width:34em;text-align:left;counter-reset:s}
+  .steps li{position:relative;padding:9px 0 9px 34px;border-top:1px solid var(--line);font-size:1rem}
+  .steps li:last-child{border-bottom:1px solid var(--line)}
+  .steps li::before{counter-increment:s;content:counter(s);position:absolute;left:4px;top:.55em;width:22px;height:22px;border-radius:50%;
+    background:var(--ink);color:var(--ivory);font-size:.8rem;line-height:22px;text-align:center}
+  .guide-line{margin:26px auto 0;font-size:.95rem;max-width:40ch}
+  .guide-line a{color:var(--ink)}
+  .btn:focus-visible,a:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
   .disclaimer{margin:28px auto 0;max-width:36ch;font-size:1rem;color:var(--ink)}
   footer{margin-top:36px;font-size:.8rem;color:var(--muted)}
   footer .rule{margin:0 auto 14px;width:40px}
@@ -77,8 +93,10 @@
     <h1>Know who you’re booking before the big night</h1>
 
     <figure class="sample">
-      <img src="sample-page1.png" width="935" height="1210" alt="Sample CurbCrown Report page 1 for a fictional company with illustrative data, including the public reputation and records summary">
-      <figcaption class="sample-label">Sample report page — fictional company, illustrative data.</figcaption>
+      <a href="sample-page1.png" aria-label="Open the sample report page full size">
+        <img src="sample-page1.png" width="1870" height="2420" alt="Sample CurbCrown Report page 1 for a fictional company with illustrative data. It lists each public record checked, marked Ask, Nothing found or Not verified, with questions to ask the operator.">
+      </a>
+      <figcaption class="sample-label">Sample report page — fictional company, illustrative data. Tap the image to enlarge.</figcaption>
     </figure>
 
     <section class="check" aria-labelledby="what-we-check">
@@ -99,22 +117,33 @@
       <p class="fine">News and state attorney general searches are added when we run them for an order. Anything we could not check is listed as not checked. Each flag is a question to ask the operator, not a conclusion.</p>
     </section>
 
+    <section class="check" aria-labelledby="how-it-works">
+      <h2 id="how-it-works">How it works</h2>
+      <ol class="steps">
+        <li>Choose the report below, or request a free one.</li>
+        <li>Give us the company name or USDOT number of the limo, party bus or coach company.</li>
+        <li>We review the public records by hand and email you the report.</li>
+      </ol>
+    </section>
+
     <section aria-labelledby="first-check">
-      <h2 id="first-check">First check free for planners and venues</h2>
-      <p class="lead">Request one complimentary CurbCrown Report™ for an operator you are considering.</p>
+      <h2 id="first-check">First 10 reports free for planners and venues</h2>
+      <p class="lead">US wedding planners, event venues, hotel concierges, and prom and event planners: the first 10 to ask get one free CurbCrown Report™ for a US company you are considering.</p>
       <div class="request-wrap">
-        <a class="btn" href="mailto:jacob@klcautomation.net?subject=Free%20CurbCrown%20Report%20check%20request&body=Name%3A%0A%0ABusiness%20%28planner%2Fvenue%29%3A%0A%0AEmail%3A%0A%0AOperator%20name%20or%20USDOT%3A%0A%0A">Request my free check</a>
+        <a class="btn" href="mailto:jacob@klcautomation.net?subject=Free%20CurbCrown%20Report%20request&body=Name%3A%0A%0ABusiness%20%28planner%2C%20venue%20or%20concierge%29%3A%0A%0AEmail%3A%0A%0ACompany%20name%20or%20USDOT%20number%20to%20check%3A%0A%0A">Request my free report</a>
       </div>
-      <p class="fine">Opens your email app. One free check per planner or venue.</p>
+      <p class="fine">Opens your email app. One free report per planner or venue, in the order requests arrive. In return we ask for a short, honest testimonial or review after you use it; no particular rating is required, and if you share it publicly please say the report was free. We aim to email free reports within 2 business days. When the 10 are claimed, this offer ends.</p>
     </section>
 
     <section aria-labelledby="pay-line">
       <p class="pay-line" id="pay-line">Delivered by email within 2 business days of your order, usually sooner, or your money back. Orders after 5 PM ET or on weekends start the next business day.</p>
       <p class="pay-wrap">
-        <a class="btn" href="https://buy.stripe.com/00wdR32iLeNoeve2Tpes004">$49 Pay</a>
+        <a class="btn" href="https://buy.stripe.com/00wdR32iLeNoeve2Tpes004">Get the $49 report</a>
       </p>
-      <p class="pack-line"><a href="https://buy.stripe.com/28EaER1eH8p0aeY8dJes005">Planners: 10 checks for $349</a></p>
-      <p class="fine">Planner packs: each report within 2 business days of sending us the operator name.</p>
+      <p class="fine">Have the company name or USDOT number ready. If we are unable to deliver, you get a full refund.</p>
+      <p class="pack-line"><a href="https://buy.stripe.com/28EaER1eH8p0aeY8dJes005">Planners: 10 reports for $349</a></p>
+      <p class="fine">Planner packs: each report within 2 business days of sending us the company name.</p>
+      <p class="guide-line">Want to look things up yourself first? <a href="check-it-yourself/">See our free guide to official records websites</a>.</p>
     </section>
 
     <p class="disclaimer">Not a safety rating. Public records only.</p>

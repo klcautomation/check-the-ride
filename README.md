@@ -10,7 +10,8 @@ and never rename this repo or the `klcautomation` account.
 
 | Public URL | File |
 |---|---|
-| https://klcautomation.github.io/check-the-ride/ | `index.html`, `sample-page1.png` (videos and posters remain at their existing URLs) |
+| https://klcautomation.github.io/check-the-ride/ | `index.html`, `sample-page1.png` (2x size, 1870 px wide), `favicon.svg` (videos and posters remain at their existing URLs) |
+| https://klcautomation.github.io/check-the-ride/check-it-yourself/ | `check-it-yourself/index.html` (free guide to official records sites; separate from the paid report) |
 | https://klcautomation.github.io/check-the-ride/partners/ | `partners/index.html` |
 | https://klcautomation.github.io/check-the-ride/partners/demo.mp4 | widescreen demo |
 | https://klcautomation.github.io/check-the-ride/partners/demo-vertical.mp4 | phone demo |
@@ -28,3 +29,5 @@ Rules:
 - Pages serves from `main` at `/`. Don't archive the repo, make it private, or change the Pages source.
 - If the site ever moves to klcautomation.net, leave this repo up and add redirects from every path above.
 - Every page keeps `<meta name="robots" content="noindex, nofollow">`.
+
+- Copy rules for every page: write `CurbCrown Report™` (never ®); the exact line `Not a safety rating. Public records only.` must appear on every page, and the word "safety" appears nowhere else; no letter grades or colors; say "Derby week"; delivery promise is the one sentence used on the landing page. Run the pre-deploy check before every push (it is kept outside this repo).
