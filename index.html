@@ -49,6 +49,17 @@
     padding:14px 18px;font-size:1.05rem;font-family:inherit;width:100%;text-align:center;
     text-decoration:none;line-height:1.2}
   .btn:hover{background:#222}
+  .hero{max-width:38em;margin:0 auto 28px}
+  .hero h1{margin-bottom:14px}
+  .hero .lead{max-width:44ch;margin-bottom:18px}
+  .hero .pay-wrap{margin:0 auto}
+  .hero .sample-link{display:inline-block;margin-top:12px;color:var(--ink);text-underline-offset:3px}
+  .brief{max-width:34em;padding:22px;text-align:left;border:1px solid var(--line);border-radius:10px;background:var(--card)}
+  .brief h2{max-width:none}
+  .brief p{margin:10px 0}
+  .brief .fine{max-width:none}
+  .brief a{color:var(--ink)}
+  .sample{margin-top:22px}
   .check{max-width:34em}
   .check .lead{max-width:40ch}
   .check ul{list-style:none;margin:18px auto 0;padding:0;text-align:left}
@@ -88,16 +99,25 @@
     <p class="brand">KLC Automation</p>
     <p class="product">CurbCrown Report<sup class="tm">™</sup></p>
     <hr class="rule">
-    <p class="sub">a plain-English records review</p>
+    <section class="hero" aria-labelledby="booking-title">
+      <p class="sub">Your private booking brief</p>
+      <h1 id="booking-title">Know who’s operating your ride before you book.</h1>
+      <p class="lead">Booking a limo, shuttle, or charter? Get a plain-English review of the company’s public records and the exact questions to ask before you pay a deposit.</p>
+      <p class="pay-wrap"><a class="btn" href="https://buy.stripe.com/00wdR32iLeNoeve2Tpes004">Order your report · $49</a></p>
+      <p class="fine">One U.S. operator. Delivered by email within 2 business days, or your money back.</p>
+      <a class="sample-link" href="#sample-brief">See a sample brief</a>
+      <p class="fine">Not a safety rating. Public records only.</p>
+    </section>
 
-    <h1>Know who you’re booking before the big night</h1>
+    <section class="brief" id="sample-brief" aria-labelledby="sample-title">
+      <h2 id="sample-title">What you get in plain English</h2>
+      <p><strong>What the records show.</strong> In this example, the operator has permission to operate and an insurance filing on record. Three of 12 vehicle inspections took a vehicle off the road. One crash was reported in the past two years.</p>
+      <p><strong>What to ask.</strong> “Will your company operate our ride? What came up in the inspections, and what did you fix?”</p>
+      <p><strong>Before you pay.</strong> Confirm who will operate the ride, the written price, and what happens if the vehicle or operator changes.</p>
+      <p class="fine">Fictional example. An actual report includes sources and the date each record was checked. <a href="sample-page1.png">See the detailed sample</a>.</p>
+    </section>
 
-    <figure class="sample">
-      <a href="sample-page1.png" aria-label="Open the sample report page full size">
-        <img src="sample-page1.png" width="1870" height="2420" alt="Sample CurbCrown Report page 1 for a fictional company with illustrative data. It lists each public record checked, marked Ask, Nothing found or Not verified, with questions to ask the operator.">
-      </a>
-      <figcaption class="sample-label">Sample report page — fictional company, illustrative data. Tap the image to enlarge.</figcaption>
-    </figure>
+
 
     <section class="check" aria-labelledby="what-we-check">
       <h2 id="what-we-check">What we check</h2>
