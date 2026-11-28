@@ -10,13 +10,10 @@ and never rename this repo or the `klcautomation` account.
 
 | Public URL | File |
 |---|---|
-| https://klcautomation.github.io/check-the-ride/ | `index.html`, `sample-page1.png` (2x size, 1870 px wide), `favicon.svg` (videos and posters remain at their existing URLs) |
+| https://klcautomation.github.io/check-the-ride/ | `index.html`, `sample-page1.png` (2x size, 1870 px wide), `favicon.svg` (the old demo videos and posters were removed 2026-11-27) |
 | https://klcautomation.github.io/check-the-ride/check-it-yourself/ | `check-it-yourself/index.html` (free guide to official records sites; separate from the paid report) |
 | https://klcautomation.github.io/check-the-ride/partners/ | `partners/index.html` |
-| https://klcautomation.github.io/check-the-ride/partners/demo.mp4 | widescreen demo |
-| https://klcautomation.github.io/check-the-ride/partners/demo-vertical.mp4 | phone demo |
 | https://klcautomation.github.io/check-the-ride/partners/one-pager.pdf | customer leave-behind (QR points to the root URL) |
-
 | https://klcautomation.github.io/check-the-ride/checkout/ | `checkout/index.html` (lists all four packages) |
 | https://klcautomation.github.io/check-the-ride/report/ | `report/index.html` → existing $49 Stripe link |
 | https://klcautomation.github.io/check-the-ride/event/ | `event/index.html` → existing $129 Stripe link |

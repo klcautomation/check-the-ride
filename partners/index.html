@@ -42,14 +42,7 @@
   <hr class="rule">
   <p class="sub">a plain-English records review. Everything you need to show it to hotels, venues, wedding planners and event folks.</p>
 
-  <div id="frame" class="frame v-tall">
-    <video id="demo" controls playsinline preload="metadata" poster="poster-vertical.jpg">
-      <source src="demo-vertical.mp4" type="video/mp4">
-      Your browser can't play this video. <a href="demo-vertical.mp4">Download it here.</a>
-    </video>
-  </div>
-  <p class="alt">Demo video, 80 seconds. The report shown is a fictional sample with example data.<br>
-    Download: <a href="demo-vertical.mp4" download>phone version</a> · <a href="demo.mp4" download>widescreen version</a></p>
+  <p class="alt">The demo video is being updated to the CurbCrown Report™ name. For now, show the sample report on the customer page: <a href="../">klcautomation.github.io/check-the-ride</a></p>
 
   <h2>Print and pitch</h2>
   <div class="cards">
@@ -67,23 +60,5 @@
   <p class="disclaimer" style="margin-top:8px">Informational only, not legal or insurance advice. Does not replace FMCSA (or KYTC/FMCSA for Kentucky, Indiana DOR/FMCSA for Indiana intrastate). Verify insurance directly.</p>
   <footer><hr class="rule">© 2026 KLC Automation LLC · 1946 Fisher Ln, Jeffersonville, IN 47130</footer>
 </main>
-<script>
-(function(){
-  var v=document.getElementById('demo'),f=document.getElementById('frame');
-  var mq=window.matchMedia('(min-width: 768px) and (orientation: landscape)');
-  var cur='';
-  function pick(){
-    var wide=mq.matches, src=wide?'demo.mp4':'demo-vertical.mp4';
-    if(src===cur) return;
-    var playing=!v.paused, t=v.currentTime||0;
-    cur=src; f.className='frame '+(wide?'v-wide':'v-tall');
-    v.poster=wide?'poster.jpg':'poster-vertical.jpg';
-    v.querySelector('source').src=src; v.load();
-    if(t>0){v.addEventListener('loadedmetadata',function h(){v.currentTime=t;if(playing)v.play();v.removeEventListener('loadedmetadata',h);});}
-  }
-  pick();
-  if(mq.addEventListener) mq.addEventListener('change',pick); else if(mq.addListener) mq.addListener(pick);
-})();
-</script>
 </body>
 </html>
