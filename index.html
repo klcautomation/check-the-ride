@@ -83,7 +83,28 @@
     background:var(--ink);color:var(--ivory);font-size:.8rem;line-height:22px;text-align:center}
   .guide-line{margin:26px auto 0;font-size:.95rem;max-width:40ch}
   .guide-line a{color:var(--ink)}
-  .btn:focus-visible,a:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+  #first-check{scroll-margin-top:20px}
+  .hero .fine a{color:var(--ink);text-underline-offset:3px}
+  .hero .free-line{max-width:46em}
+  .request-form{max-width:360px;margin:0 auto;text-align:left}
+  .request-form label{display:block;margin:14px 0 0;font-size:.9rem;color:var(--ink)}
+  .request-form .optional{font-size:.82rem;color:var(--muted);font-weight:400}
+  .request-form input,.request-form textarea{
+    display:block;width:100%;margin-top:6px;padding:10px 12px;
+    font:inherit;color:var(--ink);background:var(--card);
+    border:1px solid var(--line);border-radius:6px}
+  .request-form textarea{min-height:4.5em;resize:vertical}
+  .request-form .to-line{margin:14px 0 0;font-size:.86rem;color:var(--muted)}
+  .request-form .to-line a{color:var(--ink);text-underline-offset:3px}
+  .request-form .btn{margin-top:16px;cursor:pointer;width:100%;appearance:none;-webkit-appearance:none}
+  .btn-secondary{
+    display:none;background:transparent;color:var(--ink);
+    border:1px solid var(--ink);border-radius:6px;
+    padding:14px 18px;font-size:1.05rem;font-family:inherit;width:100%;
+    margin-top:10px;cursor:pointer;line-height:1.2;appearance:none;-webkit-appearance:none}
+  html.js .btn-secondary{display:block}
+  .request-status{margin:10px 0 0;font-size:.86rem;color:var(--ink);min-height:1.3em}
+  .btn:focus-visible,.btn-secondary:focus-visible,a:focus-visible,.request-form input:focus-visible,.request-form textarea:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
   .disclaimer{margin:28px auto 0;max-width:36ch;font-size:1rem;color:var(--ink)}
   footer{margin-top:36px;font-size:.8rem;color:var(--muted)}
   footer .rule{margin:0 auto 14px;width:40px}
@@ -105,6 +126,7 @@
       <p class="lead">Booking a limo, shuttle, or charter? Get a plain-English review of the company’s public records and the exact questions to ask before you pay a deposit.</p>
       <p class="pay-wrap"><a class="btn" href="https://buy.stripe.com/00wdR32iLeNoeve2Tpes004">Order your report · $49</a></p>
       <p class="fine">One U.S. operator. Delivered by email within 2 business days, or your money back.</p>
+      <p class="fine free-line"><a href="#first-check">Planners and venues: first 10 get one free&nbsp;report</a></p>
       <a class="sample-link" href="#sample-brief">See a sample brief</a>
       <p class="fine">Not a safety rating. Public records only.</p>
     </section>
@@ -155,10 +177,37 @@
     <section aria-labelledby="first-check">
       <h2 id="first-check">First 10 reports free for planners and venues</h2>
       <p class="lead">US wedding planners, event venues, hotel concierges, and prom and event planners: the first 10 to ask get one free CurbCrown Report™ for a US company you are considering.</p>
-      <div class="request-wrap">
-        <a class="btn" href="mailto:curbcrown@klcautomation.net?subject=Free%20CurbCrown%20Report%20request&body=Name%3A%0A%0ABusiness%20%28planner%2C%20venue%20or%20concierge%29%3A%0A%0AEmail%3A%0A%0ACompany%20name%20or%20USDOT%20number%20to%20check%3A%0A%0A">Request my free report</a>
-      </div>
-      <p class="fine">Opens your email app. One free report per planner or venue, in the order requests arrive. In return we ask for a short, honest testimonial or review after you use it; no particular rating is required, and if you share it publicly please say the report was free. We aim to email free reports within 2 business days. When the 10 are claimed, this offer ends.</p>
+      <form id="free-report-request" class="request-form" action="mailto:curbcrown@klcautomation.net?subject=Free%20CurbCrown%20Report%20request" method="post" enctype="text/plain">
+        <label for="req-name">Name</label>
+        <input id="req-name" name="name" type="text" autocomplete="name" maxlength="200" required>
+
+        <label for="req-business">Business or venue</label>
+        <input id="req-business" name="business" type="text" autocomplete="organization" maxlength="200" required>
+
+        <label for="req-email">Email</label>
+        <input id="req-email" name="email" type="email" autocomplete="email" maxlength="200" required>
+
+        <label for="req-company">Company legal name</label>
+        <input id="req-company" name="company" type="text" maxlength="300" required>
+
+        <label for="req-usdot">USDOT number, if known <span class="optional">(optional)</span></label>
+        <input id="req-usdot" name="usdot" type="text" inputmode="numeric" maxlength="20" autocomplete="off">
+
+        <label for="req-note">Note <span class="optional">(optional)</span></label>
+        <textarea id="req-note" name="note" maxlength="1000" rows="3"></textarea>
+
+        <p class="to-line">Send to <a href="mailto:curbcrown@klcautomation.net">curbcrown@klcautomation.net</a></p>
+
+        <button type="submit" class="btn">Request my free report</button>
+        <button type="button" class="btn-secondary" id="copy-request">Copy request</button>
+        <p class="request-status" id="request-status" role="status" aria-live="polite"></p>
+      </form>
+      <noscript>
+        <div class="request-wrap">
+          <a class="btn" href="mailto:curbcrown@klcautomation.net?subject=Free%20CurbCrown%20Report%20request&amp;body=Name%3A%0A%0ABusiness%20%28planner%2C%20venue%20or%20concierge%29%3A%0A%0AEmail%3A%0A%0ACompany%20name%20or%20USDOT%20number%20to%20check%3A%0A%0A">Request my free report</a>
+        </div>
+      </noscript>
+      <p class="fine">We’ll try to open your email app with this request. If that doesn’t work, copy the request and send it to the address above. One free report per planner or venue, in the order requests arrive. In return we ask for a short, honest testimonial or review after you use it; no particular rating is required, and if you share it publicly please say the report was free. We aim to email free reports within 2 business days. When the 10 are claimed, this offer ends.</p>
     </section>
 
     <section aria-labelledby="pay-line">
@@ -180,5 +229,94 @@
       <p>Informational only, not legal or insurance advice. Does not replace FMCSA (or KYTC/FMCSA for Kentucky, Indiana DOR/FMCSA for Indiana intrastate). Verify insurance directly.</p>
     </footer>
   </main>
+
+<script>
+(function () {
+  var REQUEST_TO = 'curbcrown@klcautomation.net';
+  var SUBJECT = 'Free CurbCrown Report request';
+  var form = document.getElementById('free-report-request');
+  var statusEl = document.getElementById('request-status');
+  var copyBtn = document.getElementById('copy-request');
+  if (!form || !statusEl || !copyBtn) return;
+  document.documentElement.classList.add('js');
+
+  function val(id) {
+    var el = document.getElementById(id);
+    return el ? el.value.trim() : '';
+  }
+
+  function buildMessage() {
+    var lines = [
+      'Name: ' + val('req-name'),
+      'Business or venue: ' + val('req-business'),
+      'Email: ' + val('req-email'),
+      'Company legal name: ' + val('req-company'),
+      'USDOT number, if known: ' + (val('req-usdot') || '(not provided)')
+    ];
+    var note = val('req-note');
+    if (note) lines.push('Note: ' + note);
+    return lines.join('\n');
+  }
+
+  function setStatus(text) {
+    statusEl.textContent = text;
+  }
+
+  function copyText(text) {
+    if (navigator.clipboard && window.isSecureContext && navigator.clipboard.writeText) {
+      return navigator.clipboard.writeText(text);
+    }
+    return new Promise(function (resolve, reject) {
+      var ta = document.createElement('textarea');
+      ta.value = text;
+      ta.setAttribute('readonly', '');
+      ta.style.position = 'fixed';
+      ta.style.left = '-9999px';
+      document.body.appendChild(ta);
+      ta.select();
+      try {
+        if (document.execCommand('copy')) resolve();
+        else reject(new Error('copy failed'));
+      } catch (err) {
+        reject(err);
+      } finally {
+        document.body.removeChild(ta);
+      }
+    });
+  }
+
+  function clipboardPayload() {
+    return 'To: ' + REQUEST_TO + '\nSubject: ' + SUBJECT + '\n\n' + buildMessage();
+  }
+
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    if (!form.reportValidity()) return;
+    var body = buildMessage();
+    var href = 'mailto:' + REQUEST_TO +
+      '?subject=' + encodeURIComponent(SUBJECT) +
+      '&body=' + encodeURIComponent(body);
+    if (href.length > 1800) {
+      copyText(clipboardPayload()).then(function () {
+        setStatus('This request is too long for an email app link. It is copied — paste it into a message to ' + REQUEST_TO + '.');
+      }).catch(function () {
+        setStatus('This request is too long for an email app link. Copy it and send it to ' + REQUEST_TO + '.');
+      });
+      return;
+    }
+    window.location.href = href;
+    setStatus('If your email app did not open, use Copy request and send it to ' + REQUEST_TO + '.');
+  });
+
+  copyBtn.addEventListener('click', function () {
+    if (!form.reportValidity()) return;
+    copyText(clipboardPayload()).then(function () {
+      setStatus('Copied. Paste it into a message to ' + REQUEST_TO + '.');
+    }).catch(function () {
+      setStatus('Could not copy automatically. Send this request to ' + REQUEST_TO + '.');
+    });
+  });
+})();
+</script>
 </body>
 </html>
