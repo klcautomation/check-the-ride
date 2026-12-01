@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CurbCrown Report™ — Public records certificate (fictional sample)</title>
+<style>
+  :root {
+    --ivory: #f7f2e8;
+    --ivory-deep: #efe6d4;
+    --ink: #161314;
+    --wine: #7c2d3a;
+    --gold: #c9a24b;
+    --gold-deep: #8e6e2c;
+    --muted: #5a5348;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; background: #e8e0d0; color: var(--ink); }
+  body {
+    font-family: Georgia, "Times New Roman", Times, serif;
+    line-height: 1.45;
+  }
+  .toolbar {
+    max-width: 8.5in;
+    margin: 16px auto 8px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px 12px;
+    align-items: center;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+    font-size: 13px;
+    color: var(--muted);
+  }
+  .toolbar strong { color: var(--ink); font-weight: 600; }
+  .toolbar button {
+    appearance: none;
+    border: 1px solid var(--gold-deep);
+    background: var(--wine);
+    color: var(--ivory);
+    font: inherit;
+    padding: 6px 12px;
+    border-radius: 4px;
+    cursor: pointer;
+  }
+  .sheet-wrap { padding: 0 12px 32px; }
+  .sheet {
+    width: 8.5in;
+    min-height: 11in;
+    margin: 0 auto;
+    background: var(--ivory);
+    color: var(--ink);
+    position: relative;
+    box-shadow: 0 8px 28px rgba(22,19,20,.16);
+  }
+  .sheet.a4 {
+    width: 210mm;
+    min-height: 297mm;
+  }
+  .frame {
+    position: absolute;
+    inset: 0.38in;
+    border: 1.5px solid var(--gold);
+    pointer-events: none;
+  }
+  .frame:after {
+    content: "";
+    position: absolute;
+    inset: 6px;
+    border: 0.5px solid var(--gold);
+  }
+  .inner {
+    position: relative;
+    padding: 0.7in 0.75in 0.65in;
+  }
+  .kicker {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    letter-spacing: .22em;
+    text-transform: uppercase;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+    font-size: 10px;
+    color: var(--muted);
+    margin: 0 0 10px;
+  }
+  .sample-flag {
+    display: inline-block;
+    letter-spacing: .16em;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+    font-size: 10px;
+    font-weight: 700;
+    text-transform: uppercase;
+    color: var(--wine);
+    border: 1px solid var(--gold);
+    padding: 4px 9px;
+    margin: 0 0 18px;
+    background: #fffdf8;
+  }
+  h1 {
+    font-weight: 400;
+    font-size: 34px;
+    letter-spacing: .01em;
+    line-height: 1.1;
+    margin: 0 0 6px;
+    color: var(--wine);
+  }
+  h1 .tm { font-size: .5em; position: relative; top: -0.55em; }
+  .tagline {
+    margin: 0 0 16px;
+    font-size: 16px;
+    font-style: italic;
+    color: var(--ink);
+  }
+  .rule {
+    width: 84px;
+    height: 1px;
+    background: var(--gold);
+    border: 0;
+    margin: 0 0 22px;
+  }
+  .lede {
+    margin: 0 0 22px;
+    max-width: 46ch;
+    color: var(--muted);
+    font-size: 14.5px;
+  }
+  .meta {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 14px 28px;
+    margin: 0 0 26px;
+    padding: 16px 18px;
+    background: #fffdf8;
+    border-top: 1px solid var(--ivory-deep);
+    border-bottom: 1px solid var(--ivory-deep);
+  }
+  .meta dt {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+    font-size: 9.5px;
+    letter-spacing: .16em;
+    text-transform: uppercase;
+    color: var(--muted);
+    margin: 0 0 3px;
+  }
+  .meta dd {
+    margin: 0;
+    font-size: 16px;
+  }
+  .meta .note {
+    display: block;
+    margin-top: 2px;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+    font-size: 11px;
+    color: var(--muted);
+    font-style: normal;
+  }
+  h2 {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+    font-size: 10.5px;
+    letter-spacing: .2em;
+    text-transform: uppercase;
+    font-weight: 650;
+    color: var(--wine);
+    margin: 0 0 12px;
+  }
+  table.snap {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 0 0 22px;
+    font-size: 14.5px;
+  }
+  table.snap th, table.snap td {
+    text-align: left;
+    padding: 11px 12px;
+    border-bottom: 1px solid #e4d8c0;
+    vertical-align: top;
+  }
+  table.snap tr:last-child th, table.snap tr:last-child td { border-bottom: 0; }
+  table.snap th {
+    width: 42%;
+    font-weight: 400;
+    color: var(--ink);
+  }
+  table.snap td { color: var(--ink); }
+  table.snap .sub {
+    display: block;
+    margin-top: 2px;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+    font-size: 11px;
+    color: var(--muted);
+  }
+  .ask {
+    margin: 0 0 28px;
+    padding: 14px 16px;
+    border-left: 3px solid var(--gold);
+    background: #fffdf8;
+    font-size: 14.5px;
+  }
+  .ask strong { font-weight: 600; }
+  .foot {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+    font-size: 11.5px;
+    color: var(--muted);
+    line-height: 1.5;
+  }
+  .disclaimer {
+    margin: 0 0 8px;
+    color: var(--ink);
+    font-size: 13px;
+    font-family: Georgia, "Times New Roman", Times, serif;
+  }
+  .addr { margin: 10px 0 0; }
+  @page { size: letter; margin: 0; }
+  @page a4 { size: A4; margin: 0; }
+  @media print {
+    body { background: white; }
+    .toolbar { display: none !important; }
+    .sheet-wrap { padding: 0; }
+    .sheet, .sheet.a4 {
+      width: 100%;
+      min-height: 100vh;
+      margin: 0;
+      box-shadow: none;
+    }
+    .frame { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+    * { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  }
+</style>
+</head>
+<body>
+  <div class="toolbar">
+    <strong>Fictional example — sample data only.</strong>
+    Fictional example data only. Print to PDF for a wedding binder or executive itinerary.
+    <button type="button" onclick="printLetter()">Print / PDF · Letter</button>
+    <button type="button" onclick="printA4()">Print / PDF · A4</button>
+  </div>
+  <div class="sheet-wrap">
+    <article class="sheet" id="sheet">
+      <div class="frame" aria-hidden="true"></div>
+      <div class="inner">
+        <p class="kicker"><span>KLC Automation LLC</span><span>Public Records Checked</span></p>
+        <p class="sample-flag">Fictional example · Sample data only · No public records were checked for this page</p>
+        <h1>CurbCrown Report<sup class="tm">™</sup></h1>
+        <p class="tagline">Public records certificate</p>
+        <hr class="rule">
+        <p class="lede">A plain-English snapshot of what was on the public record for a named company, prepared for a planner or venue to keep with the booking file.</p>
+
+        <dl class="meta">
+          <div>
+            <dt>Prepared for</dt>
+            <dd>Sample Wedding &amp; Event Planning<span class="note">Fictional planner / venue name</span></dd>
+          </div>
+          <div>
+            <dt>Operator reviewed</dt>
+            <dd>Sample Coach Co.<span class="note">Fictional company name</span></dd>
+          </div>
+          <div>
+            <dt>Records checked as of</dt>
+            <dd>15 November 2026<span class="note">Example check date</span></dd>
+          </div>
+          <div>
+            <dt>Document</dt>
+            <dd>CurbCrown Report™<span class="note">Private booking brief · sample</span></dd>
+          </div>
+        </dl>
+
+        <h2>Public-records snapshot</h2>
+        <table class="snap">
+          <tr>
+            <th>Operating Authority<span class="sub">Whether permission to operate appears on the public record</span></th>
+            <td>On file as of the check date<span class="sub">Example result · not a grade or a forecast</span></td>
+          </tr>
+          <tr>
+            <th>Insurance on File<span class="sub">Whether a liability insurance filing appears on the public record</span></th>
+            <td>On file as of the check date<span class="sub">A filing is not proof of coverage for a trip. Confirm a current certificate with the insurer.</span></td>
+          </tr>
+          <tr>
+            <th>Official Registry Match<span class="sub">Whether the name on the public record matches the name provided</span></th>
+            <td>The name on the public record matches the name provided<span class="sub">Example result · a mismatch would be a question to ask, not a conclusion</span></td>
+          </tr>
+        </table>
+
+        <p class="ask"><strong>What to ask before a deposit.</strong> “Will your company operate our ride? Please confirm the legal company name, and send a current certificate of insurance we can verify directly.”</p>
+
+        <div class="foot">
+          <p class="disclaimer"><strong>Not a safety rating. Public records only.</strong></p>
+          <p>Informational only, not legal or insurance advice. This certificate summarizes selected public records as of the check date. It is not an endorsement, not a grade, and not a guarantee about any trip, vehicle, driver, or coverage. Each actual CurbCrown Report™ lists the sources and the date checked for each item.</p>
+          <p class="addr">© 2026 KLC Automation LLC · 1946 Fisher Ln, Jeffersonville, IN 47130 · curbcrown.klcautomation.net</p>
+        </div>
+      </div>
+    </article>
+  </div>
+  <script>
+    function printLetter() {
+      document.getElementById("sheet").classList.remove("a4");
+      var s = document.getElementById("print-size");
+      if (s) s.remove();
+      s = document.createElement("style");
+      s.id = "print-size";
+      s.textContent = "@page { size: letter; margin: 0; }";
+      document.head.appendChild(s);
+      window.print();
+    }
+    function printA4() {
+      document.getElementById("sheet").classList.add("a4");
+      var s = document.getElementById("print-size");
+      if (s) s.remove();
+      s = document.createElement("style");
+      s.id = "print-size";
+      s.textContent = "@page { size: A4; margin: 0; }";
+      document.head.appendChild(s);
+      window.print();
+    }
+  </script>
+</body>
+</html>

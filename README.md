@@ -1,28 +1,26 @@
-# Check the Ride · KLC Automation (GitHub Pages)
+# CurbCrown Report™ · KLC Automation
 
-Public product name (as of November 16, 2026): **CurbCrown Report™**, tagline “a plain-English records review.” The repo name and public URL stay `check-the-ride`. Do not rename this repo or the paths below.
+Public site: [CurbCrown Report™](https://curbcrown.klcautomation.net/). A plain-English records review. Not a safety rating. Public records only.
 
-## DO NOT RENAME OR DELETE - partner links live here
+The GitHub repository name stays as it is so existing partner paths keep working. Do not rename this repository, move or delete the paths below, or change the GitHub Pages source. Update a file by overwriting it under the same name. Pages serves from `main` at `/`.
 
-Referral partners have these links printed and saved. They must keep working for years.
-Update a file by overwriting it under the **same name**. Never rename, move or delete these paths,
-and never rename this repo or the `klcautomation` account.
+## Public paths
 
-| Public URL | File |
+| Public page | File |
 |---|---|
-| https://klcautomation.github.io/check-the-ride/ | `index.html`, `sample-page1.png` (2x size, 1870 px wide), `favicon.svg` (the old demo videos and posters were removed 2026-11-27) |
-| https://klcautomation.github.io/check-the-ride/check-it-yourself/ | `check-it-yourself/index.html` (free guide to official records sites; separate from the paid report) |
-| https://klcautomation.github.io/check-the-ride/partners/ | `partners/index.html` |
-| https://klcautomation.github.io/check-the-ride/partners/one-pager.pdf | customer leave-behind (QR points to the root URL) |
-| https://klcautomation.github.io/check-the-ride/checkout/ | `checkout/index.html` (lists all four packages) |
-| https://klcautomation.github.io/check-the-ride/report/ | `report/index.html` → existing $49 Stripe link |
-| https://klcautomation.github.io/check-the-ride/event/ | `event/index.html` → existing $129 Stripe link |
-| https://klcautomation.github.io/check-the-ride/10pack/ | `10pack/index.html` → existing $349 Stripe link |
-| https://klcautomation.github.io/check-the-ride/operator/ | `operator/index.html` → existing $99 Stripe link |
-
+| [Customer page](https://curbcrown.klcautomation.net/) | `index.html`, `sample-booking-brief.pdf`, `sample-booking-brief.jpg`, `sample-page1.png`, `favicon.svg` |
+| [Official records guide](https://curbcrown.klcautomation.net/check-it-yourself/) | `check-it-yourself/index.html` |
+| [Partner packet](https://curbcrown.klcautomation.net/partners/) | `partners/index.html` |
+| [Leave-behind (PDF)](https://curbcrown.klcautomation.net/partners/one-pager.pdf) | `partners/one-pager.pdf` |
+| [Checkout](https://curbcrown.klcautomation.net/checkout/) | `checkout/index.html` (all four packages) |
+| [One-company report](https://curbcrown.klcautomation.net/report/) | `report/index.html` |
+| [Event Pack](https://curbcrown.klcautomation.net/event/) | `event/index.html` |
+| [Planner pack](https://curbcrown.klcautomation.net/10pack/) | `10pack/index.html` |
+| [Operator self-check](https://curbcrown.klcautomation.net/operator/) | `operator/index.html` |
+| [Privacy](https://curbcrown.klcautomation.net/privacy/) | `privacy/index.html` |
+| [Terms](https://curbcrown.klcautomation.net/terms/) | `terms/index.html` |
+| [Client kit for planners](https://curbcrown.klcautomation.net/client-kit/) | `client-kit/index.html`, `client-kit/certificate.html`, `client-kit/badge.svg` |
 
 Rules:
-- Keep the repo small: phone-size files only (each well under 25 MB; GitHub's hard limit is 100 MB). No raw masters.
-- Pages serves from `main` at `/`. Don't archive the repo, make it private, or change the Pages source.
-- If the site ever moves to klcautomation.net, leave this repo up and add redirects from every path above.
-- Every page keeps `<meta name="robots" content="noindex, nofollow">`.
+- Keep the repository small: phone-size files only (each well under 25 MB; GitHub's hard limit is 100 MB). No raw masters.
+- Do not archive the repository, make it private, or change the Pages source.
