@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>CurbCrown Report™ · KLC Automation</title>
-<meta name="description" content="CurbCrown Report™ — a plain-English records review. Not a safety rating. Public records only.">
+<meta name="description" content="CurbCrown Report™: a plain-English records review. Not a safety rating. Public records only.">
 <meta name="theme-color" content="#f8f3e8">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <meta property="og:type" content="website">
@@ -302,7 +302,7 @@
       '&body=' + encodeURIComponent(body);
     if (href.length > 1800) {
       copyText(clipboardPayload()).then(function () {
-        setStatus('This request is too long for an email app link. It is copied — paste it into a message to ' + REQUEST_TO + '.');
+        setStatus('This request is too long for an email app link. It is copied. Paste it into a message to ' + REQUEST_TO + '.');
       }).catch(function () {
         setStatus('This request is too long for an email app link. Copy it and send it to ' + REQUEST_TO + '.');
       });
