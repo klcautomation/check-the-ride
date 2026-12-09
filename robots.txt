@@ -1,2 +1,4 @@
 User-agent: *
 Allow: /
+
+Sitemap: https://curbcrown.klcautomation.net/sitemap.xml
