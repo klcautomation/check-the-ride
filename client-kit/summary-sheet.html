@@ -45,6 +45,17 @@
     border-radius: 4px;
     cursor: pointer;
   }
+  .toolbar a.dl {
+    appearance: none;
+    border: 1px solid var(--gold-deep);
+    background: var(--wine);
+    color: var(--ivory);
+    font: inherit;
+    padding: 6px 12px;
+    border-radius: 4px;
+    cursor: pointer;
+  }
+  .toolbar a.dl { text-decoration: none; display: inline-block; }
   .sheet-wrap { padding: 0 12px 32px; }
   .sheet {
     width: 8.5in;
@@ -236,6 +247,7 @@
     Fictional example data only. Print to PDF for a wedding binder or executive itinerary.
     <button type="button" onclick="printLetter()">Print / PDF · Letter</button>
     <button type="button" onclick="printA4()">Print / PDF · A4</button>
+    <a class="dl" href="curbcrown-summary-sheet.pdf" download>Download PDF · Letter</a>
   </div>
   <div class="sheet-wrap">
     <article class="sheet" id="sheet">
